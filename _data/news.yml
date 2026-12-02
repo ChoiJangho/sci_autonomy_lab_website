@@ -3,6 +3,9 @@ news:
     - title: Gechen presented [ResSafe](https://sciautonomy.github.io/ResSafe_Web/) at the spotlight session of the Conference on Robot Learning (CoRL), 2026.
       month: "2026-11"
       pic: 2611_corl.jpeg
+    - title: "Our lab attended [the 48th SoCal Control Workshop](https://socalcontrol.cms.caltech.edu/) at UC Santa Barbara. Zach presented his work on [Data-Driven Hamiltonian Under Parametric Uncertainty](http://arxiv.org/abs/2611.25356)."
+      month: "2026-10"
+      pic: 2610_socal_workshop.jpg
     - title: "Our lab held its first lab demo day! Students who have been working in our lab over the summer presented their work on topics including data-driven Hamilton–Jacobi reachability, time-optimal navigation for urban air taxis, safe robot manipulation and navigation, and humanoid safety filtering."
       month: "2026-10"
       pic: 2610_lab_demo.jpg
